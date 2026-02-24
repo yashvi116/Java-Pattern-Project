@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Pattern Learning</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI;}
+
+body{
+background:linear-gradient(135deg,#e3f2fd,#ffffff);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:15px;
+}
+
+.container{
+width:100%;
+max-width:520px;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+border:1px solid #90caf9;
+}
+
+h2{
+text-align:center;
+color:#1565c0;
+margin-bottom:15px;
+}
+
+input,select,button{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #90caf9;
+}
+
+button{
+background:#1976d2;
+color:white;
+font-weight:bold;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#0d47a1;
+}
+
+@media(max-width:320px){
+.container{padding:15px;}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h2>Ultimate 25 Pattern Generator</h2>
+
+<form action="pattern.jsp" method="post">
+
+<input type="number" name="num" placeholder="Enter Size" required>
+
+<select name="lang">
+<option value="en">English</option>
+<option value="hi">Hindi</option>
+<option value="gu">Gujarati</option>
+</select>
+
+<select name="type">
+
+<option value="for">Simple For Loop</option>
+<option value="odd">Odd Numbers</option>
+<option value="even">Even Numbers</option>
+
+<option value="p1">1 Star Pyramid</option>
+<option value="p2">2 Reverse Pyramid</option>
+<option value="p3">3 Diamond</option>
+<option value="p4">4 Number Pyramid</option>
+<option value="p5">5 Reverse Number</option>
+<option value="p6">6 Floyd Triangle</option>
+<option value="p7">7 0-1 Triangle</option>
+<option value="p8">8 Palindrome Pyramid</option>
+<option value="p9">9 Hollow Pyramid</option>
+<option value="p10">10 Hollow Diamond</option>
+<option value="p11">11 Left Triangle</option>
+<option value="p12">12 Right Triangle</option>
+<option value="p13">13 Inverted Left</option>
+<option value="p14">14 Inverted Right</option>
+<option value="p15">15 Centered Numbers</option>
+<option value="p16">16 Reverse Centered</option>
+<option value="p17">17 Number Diamond</option>
+<option value="p18">18 Alphabet Pyramid</option>
+<option value="p19">19 Reverse Alphabet</option>
+<option value="p20">20 Hollow Square</option>
+<option value="p21">21 Solid Square</option>
+<option value="p22">22 Number Square</option>
+<option value="p23">23 Reverse Square</option>
+<option value="p24">24 Cross Pattern</option>
+<option value="p25">25 Border Pattern</option>
+
+</select>
+
+<button type="submit">Generate Pattern</button>
+
+</form>
+</div>
+</body>
+</html>
